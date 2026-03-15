@@ -1,0 +1,758 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+a {
+    text-decoration: 0;
+}
+
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 9px;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #555;
+}
+
+body {
+    background-color: #fff;
+}
+
+section {
+    margin-top: 50px;
+}
+
+header {
+    background-color: #fff;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+    padding: 0 15%;
+
+}
+
+header .logo a {
+    font-size: 25px;
+    color: #0b9e00;
+    font-weight: bold;
+}
+
+header .logo a span {
+    color: #000;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+}
+
+.menu li {
+    margin: 0 15px;
+    list-style: none;
+}
+
+.menu li a {
+    color: #999;
+    font-size: 14px;
+    transition: 0.5s;
+
+}
+
+.menu li a:hover {
+    background-color: #0b9e00;
+    padding: 10px;
+    color: #000;
+    font-weight: bold;
+    border-radius: 20px;
+    box-shadow: 0 0 10px #000;
+}
+
+/* Home accueil CSS */
+
+#home {
+    background-image: url("Images/Background.jpg");
+    background-position: center;
+    border-radius: 30px;
+    background-size: cover;
+    height: calc(100vh - 50px);
+    display: flex;
+    margin: 20px;
+    margin-top: 70px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+}
+
+#home h2 {
+    font-size: 45px;
+    -webkit-text-stroke: #fff 0.02px;
+    color: transparent;
+    text-transform: capitalize;
+    opacity: 0;
+    animation: apparition 2s forwards;
+}
+
+#home h4 {
+    font-size: 50px;
+    color: #fff;
+    margin-bottom: 10px;
+    text-transform: capitalize;
+    opacity: 0;
+    animation: apparition 2s forwards;
+    animation-delay: 1s;
+}
+
+#home p {
+    color: #fff;
+    margin-bottom: 10px;
+    font-size: 12px;
+}
+
+
+
+/* À propos CSS */
+#a-propos {
+    margin-top: 100px;
+    margin-bottom: 50px;
+    padding: 0 10%;
+    width: 100%;
+}
+
+.title {
+    text-transform: capitalize;
+    margin: 70px 0 40px 0;
+    font-weight: bold;
+    color: #000;
+    position: relative;
+    margin-left: 15px;
+    font-size: 18px;
+}
+
+.title::after {
+    position: absolute;
+    left: -15px;
+    content: '';
+    height: 100%;
+    background-color: #0b9e00;
+    width: 5px;
+}
+
+.img-desc {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.img-desc .left {
+    position: relative;
+    margin-left: 10px;
+    height: 250px;
+    width: 40%;
+}
+
+.img-desc .right {
+    width: 57%;
+}
+
+.img-desc .left img {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    box-shadow: 0 0 10px #0b9e00;
+}
+
+.img-desc .left::after {
+    position: absolute;
+    bottom: -10px;
+    right: -10px;
+    content: '';
+    height: 100%;
+    background-color: #0b9e00;
+    width: 100%;
+    z-index: -1;
+
+}
+
+.img-desc .right h3 {
+    color: #000;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.img-desc .right p {
+    color: #000;
+    font-size: 14px;
+    margin-bottom: 36px;
+}
+
+.img-desc .right a {
+    color: #0b9e00;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 20px;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.img-desc .right a:hover {
+    background-color: #f1f1f1;
+    color: #111;
+    font-weight: bold;
+}
+
+.img-desc .right a span {
+    color: #000;
+}
+
+
+/* Parcours CSS */
+#parcours {
+    padding: 0 10%;
+    margin-bottom: 50px;
+}
+
+#parcours .content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 32px;
+}
+
+#parcours .content .box {
+    overflow: hidden;
+    position: relative;
+    height: 250px;
+    transition: 0.5s;
+}
+
+#parcours .content .box img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.box .content {
+    display: grid;
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: #f1f1f1;
+    text-align: center;
+    align-items: center;
+    transform: translate(100%);
+    transition: 0.5s;
+    box-shadow: 0 0 10px #000;
+}
+
+.box .content h4 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.box .content p {
+    padding-top: 2px;
+    padding-bottom: 20px;
+    font-size: 12px;
+}
+
+.box .content a {
+    margin-top: 60px;
+    padding: 10px 60px;
+    background-color: #0b9e00;
+    border-radius: 20px;
+    color: #111;
+    font-weight: bold;
+    transition: 0.5s;
+}
+
+.box .content a:hover {
+    background-color: #f1f1f1;
+    color: #111;
+    font-weight: bold;
+    box-shadow: 0 0 10px #0b9e00;
+}
+
+.box:hover {
+    box-shadow: 0 0 10px #0b9e00;
+}
+
+.box:hover .content {
+    transform: translateX(0);
+}
+
+
+/* Contact CSS */
+#contact {
+    padding: 0 10%;
+    margin-bottom: 50px;
+    height: 90vh;
+}
+
+#contact form {
+    background-color: #f1f1f1;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.left-right {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+
+}
+
+.left-right .left,
+.left-right .right {
+    display: flex;
+    flex-direction: column;
+    width: 49%;
+}
+
+#contact form label {
+    font-size: 14px;
+    padding: 10px 0;
+    font-weight: 600;
+}
+
+#contact form input {
+    padding: 8px;
+    outline: 0;
+    border: 1px solid #111;
+}
+
+textarea {
+    height: 150px;
+    resize: none;
+    outline: 0;
+    width: 100%;
+    padding: 10px;
+}
+
+#contact form input:focus,
+textarea:focus {
+    border: 1px solid #0b9e00;
+    box-shadow: 0 0 10px #0b9e00;
+}
+
+#contact button {
+    width: fit-content;
+    padding: 8px 40px;
+    font-weight: bold;
+    background-color: #0b9e00;
+    border: #0b9e00;
+    color: #111;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+#contact button:hover {
+    letter-spacing: 1px;
+    background-color: #f1f1f1;
+    color: #111;
+    font-weight: bold;
+    box-shadow: 0 0 10px #0b9e00;
+
+}
+
+/* Page Légendes */
+.intro-legendes {
+    padding: 0 10%;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.intro-legendes p {
+    font-size: 1.6rem;
+    line-height: 1.8;
+    color: #444;
+    text-align: justify;
+    background: #f5f5f5;
+    padding: 25px;
+    border-left: 5px solid #0b9e00;
+    border-radius: 6px;
+}
+
+.hero-legendes {
+    background-image: url("Images/PGAChampionship.b4a52b87.webp");
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    margin: 20px;
+    margin-top: 70px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-legendes::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.hero-legendes .hero-text {
+    position: relative;
+    z-index: 2;
+    color: white;
+    width: 80%;
+    max-width: 900px;
+}
+
+.hero-legendes .hero-text h1 {
+    font-size: 5rem;
+    margin-bottom: 20px;
+}
+
+.hero-legendes .hero-text p {
+    font-size: 1.8rem;
+    line-height: 1.7;
+}
+
+/* Liste des joueurs */
+#legendes-page {
+    padding: 0 10%;
+    margin-top: 80px;
+}
+
+.joueur-carte {
+    margin-bottom: 25px;
+    border: 1px solid #dcdcdc;
+    background: #f8f8f8;
+    overflow: visible;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+}
+
+.joueur-carte:hover {
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+}
+
+.joueur-carte summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+.joueur-carte summary::-webkit-details-marker {
+    display: none;
+}
+
+.joueur-resume {
+    display: flex;
+    align-items: stretch;
+    min-height: 170px;
+    background: #2f2f2f;
+    color: white;
+    position: relative;
+}
+
+.joueur-numero {
+    position: absolute;
+    top: 0;
+    left: -54px;
+    width: 70px;
+    height: 70px;
+    background: #0b9e00;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    clip-path: polygon(0 0, 78% 0, 100% 50%, 78% 100%, 0 100%);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+
+}
+
+.joueur-infos {
+    flex: 1;
+    padding: 42px 28px 22px 110px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.joueur-infos h2 {
+    font-size: 2.9rem;
+    margin-bottom: 10px;
+    transition: 0.3s ease;
+}
+
+.joueur-carte:hover .joueur-infos h2 {
+    color: #0b9e00;
+}
+
+.joueur-infos p {
+    font-size: 1.4rem;
+    color: #e4e4e4;
+    line-height: 1.5;
+}
+
+.joueur-image {
+    width: 260px;
+    height: 170px;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.joueur-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s ease;
+}
+
+.joueur-carte:hover .joueur-image img {
+    transform: scale(1.05);
+}
+
+.toggle-bar {
+    background: #fff;
+    border-top: 1px solid #e5e5e5;
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.arrow {
+    font-size: 2rem;
+    color: #0b9e00;
+    margin-left: auto;
+    transition: transform 0.3s ease;
+}
+
+.joueur-carte[open] .arrow {
+    transform: rotate(180deg);
+}
+
+.joueur-details {
+    background: #fff;
+    padding: 22px 28px;
+}
+
+.joueur-details p {
+    font-size: 1.4rem;
+    color: #222;
+    line-height: 1.8;
+}
+
+.bio-container {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+.bio-image {
+    width: 180px;
+    border: 1px solid #ddd;
+    padding: 8px;
+    background: white;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.bio-image img {
+    width: 100%;
+    height: auto;
+}
+
+.bio-image span {
+    font-size: 1.2rem;
+    color: #555;
+}
+
+.bio-text {
+    flex: 1;
+}
+
+.bio-text p {
+    font-size: 1.4rem;
+    line-height: 1.9;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+/*--Competition--*/
+.background-competition {
+    background-image: url("Images/Background-compet.jpg");
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    margin: 20px;
+    margin-top: 70px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.background-competition::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.background-competition .background-text {
+    position: relative;
+    z-index: 2;
+    color: white;
+    width: 80%;
+}
+
+.background-competition .background-text h1 {
+    font-size: 5rem;
+    margin-bottom: 20px;
+}
+
+.background-competition .background-text p {
+    font-size: 1.8rem;
+    line-height: 1.7;
+}
+
+.intro-competition {
+    padding: 0 10%;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.intro-competition p {
+    font-size: 1.6rem;
+    line-height: 1.8;
+    color: #444;
+    text-align: justify;
+    background: #f5f5f5;
+    padding: 25px;
+    border-left: 5px solid #0b9e00;
+    border-radius: 6px;
+}
+
+#competition-page {
+    margin-bottom: 80px;
+}
+
+#competition-page .title{
+    margin-left: 10%;
+}
+
+.compet-bloc {
+    display: flex;
+    align-items: center;
+    min-height: 500px;
+    background-color: #f0f0f0;
+    margin-bottom: 20px;
+}
+
+.compet-bloc.reverse {
+    flex-direction: row-reverse;
+    background-color: #e8e8e8;
+}
+
+.compet-bloc .compet-img {
+    width: 55%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+    flex-shrink: 0;
+}
+
+.compet-bloc .compet-img-placeholder {
+    width: 55%;
+    height: 500px;
+    flex-shrink: 0;
+    background-color: #2a2a2a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 80px;
+}
+
+.compet-bloc .compet-text {
+    width: 45%;
+    padding: 60px 60px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.compet-bloc .compet-text h2 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #000;
+    line-height: 1.4;
+}
+
+.compet-bloc .compet-text p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.9;
+    max-width: 380px;
+}
+
+@keyframes apparition{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+footer {
+    width: 100%;
+    margin-top: 120px;
+    border-radius: 30px 30px 0 0;
+    padding: 5px 0;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+footer .right-footer {
+    color: #999;
+    font-size: 12px;
+}
+
+footer .right-footer span {
+    color: #0b9e00;
+}
